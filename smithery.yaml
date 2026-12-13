@@ -1,0 +1,13 @@
+# Smithery configuration for the Shift-Work Schedule & Fair-Leave MCP server.
+# No API keys or remote services are required.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+    additionalProperties: false
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/shift-work-ics-mcp.js'],
+    })

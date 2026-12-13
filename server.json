@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.871922384/shift-work-ics-mcp",
+  "description": "Zero-auth, zero-dependency MCP server for shift-work schedules, RFC 5545 .ics export, holiday collision checks, night-shift sleep planning, Dinic max-flow annual-leave allocation, and SHA-256 verifiable duty draws.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/871922384/shift-work-ics-mcp",
+    "source": "github"
+  }
+}

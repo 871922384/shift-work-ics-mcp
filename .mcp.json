@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "shift-work-ics-mcp": {
+      "command": "node",
+      "args": ["bin/shift-work-ics-mcp.js"],
+      "env": {}
+    }
+  }
+}

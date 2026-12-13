@@ -1,0 +1,54 @@
+{
+  "name": "shift-work-ics-mcp",
+  "version": "1.0.0",
+  "description": "Zero-auth, zero-dependency MCP server for global shift-work schedules, RFC 5545 .ics calendar export, holiday collision checks, and verifiable fair-leave allocation.",
+  "type": "module",
+  "bin": {
+    "shift-work-ics-mcp": "bin/shift-work-ics-mcp.js"
+  },
+  "exports": {
+    ".": "./src/server.js",
+    "./tools": "./src/tools/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "server.json",
+    "smithery.yaml",
+    "glama.json",
+    "README.md",
+    "LICENSE",
+    "CITATION.cff"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/shift-work-ics-mcp.js",
+    "test": "node --test",
+    "test:spec": "node --test --test-reporter=spec"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "shift-work",
+    "shift-schedule",
+    "ics",
+    "rfc5545",
+    "calendar",
+    "annual-leave",
+    "fair-allocation",
+    "max-flow"
+  ],
+  "author": "871922384",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/871922384/shift-work-ics-mcp.git"
+  },
+  "homepage": "https://github.com/871922384/shift-work-ics-mcp",
+  "bugs": {
+    "url": "https://github.com/871922384/shift-work-ics-mcp/issues"
+  },
+  "dependencies": {}
+}

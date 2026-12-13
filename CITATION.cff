@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Shift-Work Schedule & Fair-Leave MCP Server"
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/871922384/shift-work-ics-mcp"
+url: "https://jipaiban.junshian.cn/"
+authors:
+  - name: "871922384"
+keywords:
+  - shift work
+  - shift schedule
+  - iCalendar
+  - RFC 5545
+  - Model Context Protocol
+  - annual leave
+  - max flow
+  - fair allocation
+abstract: >-
+  A zero-auth, zero-dependency MCP server that generates global shift-work
+  schedules, exports RFC 5545 calendars, checks public-holiday collisions,
+  computes scheduled-hour metrics, plans night-shift sleep windows, allocates
+  annual leave with an exact Dinic max-flow solver, and runs SHA-256
+  verifiable fair duty draws. All processing is local, offline, and
+  template-only.
